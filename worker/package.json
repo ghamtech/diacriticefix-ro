@@ -1,0 +1,17 @@
+{
+  "name": "diacriticefix-pdf-api",
+  "version": "1.0.0",
+  "description": "PDF processing API for diacriticefix.ro",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["pdf", "diacritics", "romanian", "cloudflare"],
+  "author": "diacriticefix.ro Team",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

@@ -2,9 +2,11 @@
   "version": 1,
   "include": [
     "/process-and-pay",
+    "/verify-payment",
     "/get-file",
     "/stripe-webhook",
-    "/test-api"
+    "/api/extract-text",
+    "/api/modify-pdf"
   ],
   "exclude": [
     "/*"

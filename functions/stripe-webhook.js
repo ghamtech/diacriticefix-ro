@@ -1,0 +1,19 @@
+// Handles Stripe webhook events
+export async function onRequest(context) {
+  try {
+    const worker = context.env.diacriticefix_pdf_api;
+    const response = await worker.fetch(context.request);
+    return response;
+  } catch (error) {
+    console.error('Webhook error:', error);
+    return new Response(JSON.stringify({
+      error: 'Webhook handler failed'
+    }), {
+      status: 400,
+      headers: {
+        'Content-Type': 'application/json',
+        'Access-Control-Allow-Origin': '*'
+      }
+    });
+  }
+}

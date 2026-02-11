@@ -1,0 +1,25 @@
+name = "diacriticefix-pdf-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Environment variables (set these in Cloudflare Dashboard)
+[vars]
+ENVIRONMENT = "production"
+BASE_URL = "https://diacriticefix.ro"
+STRIPE_PUBLIC_KEY = "pk_live_51SbKtIRvhJNCyR7MHEJZnVmJW1kgGTc6KysHLY45PzkLBTv6FrhomUbuyiN3mZbIOKOW3YlS8ksDeYqkIZR25Pyq006CJY9pzw"  # REPLACE WITH YOUR KEY
+STRIPE_SECRET_KEY = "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"  # REPLACE WITH YOUR KEY
+STRIPE_WEBHOOK_SECRET = "whsec_UitI3PvRVZIREWJvOo2FXlAf24dTujq6"   # REPLACE WITH YOUR SECRET
+
+# KV namespaces (create these in Cloudflare Dashboard)
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "3291def800c74ce3ba0432d5cc6e8ae1"  # Will be filled after creation
+
+# Worker limits (Free Tier compatible)
+[limits]
+cpu_ms = 50  # Free tier limit
+
+# No logpush for free tier
+# [logpush]
+# enabled = true
